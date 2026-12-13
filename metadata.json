@@ -1,0 +1,8 @@
+{
+  "name": "LensaFakta",
+  "description": "Asisten analisis visual multimodal, pengecekan fakta, dan riset harga pasar real-time berbasis Gemini 4 Hydrogen dan Google Search Grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
